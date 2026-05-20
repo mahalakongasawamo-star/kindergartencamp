@@ -1001,6 +1001,32 @@ body:hover .cursor-glow {
   background: var(--color-pure-white);
 }
 
+/* Dark-mode hero overrides — hardcoded light-mode hero colors need to adapt */
+[data-theme="dark"] .hero {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(131, 205, 22, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 10% 90%, rgba(205, 101, 27, 0.10) 0%, transparent 40%),
+    var(--surface-primary);
+}
+
+[data-theme="dark"] .hero-heading {
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .hero-description {
+  color: var(--text-secondary);
+}
+
+[data-theme="dark"] .hero .btn-secondary {
+  color: var(--text-primary);
+  border-color: var(--text-primary);
+}
+
+[data-theme="dark"] .hero .btn-secondary:hover {
+  background: var(--text-primary);
+  color: var(--surface-primary);
+}
+
 .btn-small {
   padding: var(--space-2) var(--space-5);
   font-size: 13px;
